@@ -1,0 +1,126 @@
+{
+  "version": "1.0",
+  "last_reviewed": "2026-12-27",
+  "sources": [
+    {
+      "id": "sismigra_active",
+      "name_ru": "SisMigra — активные регистрации",
+      "name_en": "SisMigra — active residence records",
+      "name_pt": "SisMigra — registros ativos de residência",
+      "status": "automated",
+      "coverage": "Monthly snapshots; latest available period is shown in data.json",
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/obmigra-1/microdados/sismigra-ativos/SISMIGRA-ATIVOS",
+      "note_ru": "В текущем конвейере загружается агрегированный ряд активных регистраций. Это запас на конец периода, не поток въездов.",
+      "note_en": "The current pipeline downloads an aggregated active-registration series. This is a period-end stock, not an arrivals flow.",
+      "note_pt": "O fluxo atual baixa uma série agregada de registros ativos. Trata-se de estoque no fim do período, não de fluxo de chegadas."
+    },
+    {
+      "id": "sismigra_entries",
+      "name_ru": "SisMigra — регистрации / год въезда",
+      "name_en": "SisMigra — registrations / year of entry",
+      "name_pt": "SisMigra — registros / ano de entrada",
+      "status": "available",
+      "coverage": "2010–2017; 2018; 2019–2020; 2021 onward releases as listed by OBMigra",
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/obmigra-1/microdados/sismigra/SISMIGRA",
+      "note_ru": "Официальные микроданные опубликованы по нескольким периодам. Следующий приоритет интеграции: год въезда, год регистрации, пол, возраст, UF и тип разрешения.",
+      "note_en": "Official microdata are published for several periods. Next integration priority: year of entry, registration year, sex, age, state and residence-permit type.",
+      "note_pt": "Os microdados oficiais estão publicados para vários períodos. Próxima prioridade: ano de entrada, ano de registro, sexo, idade, UF e tipo de autorização."
+    },
+    {
+      "id": "unhcr_asylum",
+      "name_ru": "UNHCR / ACNUR — заявления об убежище",
+      "name_en": "UNHCR — asylum applications",
+      "name_pt": "ACNUR — solicitações de refúgio",
+      "status": "automated",
+      "coverage": "1991–latest API year",
+      "url": "https://api.unhcr.org/population/v1/asylum-applications/",
+      "note_ru": "В конвейере учитываются заявления с разбивкой по стране происхождения и стране убежища. Это не число признанных беженцев.",
+      "note_en": "The pipeline counts applications by origin and asylum country. This is not the number of recognized refugees.",
+      "note_pt": "O fluxo contabiliza solicitações por país de origem e de refúgio. Não equivale ao número de refugiados reconhecidos."
+    },
+    {
+      "id": "naturalizations",
+      "name_ru": "MJSP / OBMigra — натурализации",
+      "name_en": "MJSP / OBMigra — naturalizations",
+      "name_pt": "MJSP / OBMigra — naturalizações",
+      "status": "partial",
+      "coverage": "Public methodological series from 2024; download may be blocked by Microsoft SharePoint authentication",
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/obmigra-1/microdados/naturalizacoes/Naturalizacoes",
+      "note_ru": "Поля включают страну рождения. Автозагрузка пока может завершаться ошибкой авторизации SharePoint; прежний файл не должен затираться. Исторический ряд 2010–2023 запрашивается отдельно.",
+      "note_en": "Fields include country of birth. Automated download may fail due to SharePoint authentication; previous data must not be overwritten. Historical 2010–2023 data require a separate request.",
+      "note_pt": "Os campos incluem país de nascimento. O download automático pode falhar por autenticação do SharePoint; os dados anteriores não devem ser sobrescritos. A série histórica 2010–2023 exige solicitação específica."
+    },
+    {
+      "id": "rais",
+      "name_ru": "RAIS — формальная занятость (запас трудовых связей)",
+      "name_en": "RAIS — formal employment (employment stock)",
+      "name_pt": "RAIS — emprego formal (estoque de vínculos)",
+      "status": "available",
+      "coverage": "2011 onward in OBMigra releases",
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/obmigra-1/microdados/rais/RAIS",
+      "note_ru": "Официальный ежегодный массив формальных трудовых связей на конец года. Требуется отдельная обработка гражданства/страны рождения и проверка кодов.",
+      "note_en": "Official annual dataset of formal employment relationships at year-end. Nationality/country-of-birth filtering and code validation are still required.",
+      "note_pt": "Base anual oficial de vínculos formais no fim do ano. Ainda é necessário filtrar nacionalidade/país de nascimento e validar códigos."
+    },
+    {
+      "id": "caged",
+      "name_ru": "CAGED — приёмы и увольнения",
+      "name_en": "CAGED — hires and separations",
+      "name_pt": "CAGED — admissões e desligamentos",
+      "status": "available",
+      "coverage": "2011 onward in OBMigra releases",
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/obmigra-1/microdados/caged/CAGED",
+      "note_ru": "Ежемесячные события формальной занятости. Позволит изучать вход/выход из рынка труда, но не охватывает неформальную занятость и удалённую работу за рубежом.",
+      "note_en": "Monthly formal-employment events. Useful for labour-market entry/exit, but it does not cover informal work or remote work for foreign employers.",
+      "note_pt": "Eventos mensais do emprego formal. Permite estudar admissões e desligamentos, mas não cobre trabalho informal nem trabalho remoto para empregadores estrangeiros."
+    },
+    {
+      "id": "sisconare",
+      "name_ru": "SISCONARE / CONARE — решения по убежищу",
+      "name_en": "SISCONARE / CONARE — asylum decisions",
+      "name_pt": "SISCONARE / CONARE — decisões sobre refúgio",
+      "status": "available",
+      "coverage": "Historical decision data listed by OBMigra",
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/obmigra-1/microdados",
+      "note_ru": "Нужно связать число заявлений с решениями, не смешивая положительные, отрицательные и ожидающие рассмотрения дела.",
+      "note_en": "Applications should be compared with decisions, keeping positive, negative and pending cases distinct.",
+      "note_pt": "As solicitações devem ser comparadas às decisões, mantendo separados os casos deferidos, indeferidos e pendentes."
+    },
+    {
+      "id": "school",
+      "name_ru": "INEP / Censo Escolar — образование детей",
+      "name_en": "INEP / School Census — children's education",
+      "name_pt": "INEP / Censo Escolar — educação de crianças",
+      "status": "available",
+      "coverage": "Annual school census; migration variables and safe granularity must be checked",
+      "url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/obmigra-1/microdados",
+      "note_ru": "Потенциальный источник интеграции детей в систему образования; сначала проверить доступность признаков миграционного происхождения и риск раскрытия малых групп.",
+      "note_en": "Potential source on children's integration into education; first verify migration-origin variables and disclosure risks for small groups.",
+      "note_pt": "Fonte potencial sobre integração escolar de crianças; primeiro é preciso verificar variáveis de origem migratória e riscos de identificação de grupos pequenos."
+    },
+    {
+      "id": "sinasc",
+      "name_ru": "SINASC — рождения",
+      "name_en": "SINASC — births",
+      "name_pt": "SINASC — nascimentos",
+      "status": "planned",
+      "coverage": "Annual health microdata; access and usable birthplace fields to be assessed",
+      "url": "https://datasus.saude.gov.br/transferencia-de-arquivos/",
+      "note_ru": "Можно изучить рождения у матерей, родившихся в России, только если соответствующие поля доступны и публикация агрегатов не создаёт риск идентификации.",
+      "note_en": "Births to mothers born in Russia may be studied only if the relevant fields are available and aggregate publication does not create identification risks.",
+      "note_pt": "Nascimentos de mães nascidas na Rússia só poderão ser estudados se os campos estiverem disponíveis e a divulgação agregada não criar risco de identificação."
+    },
+    {
+      "id": "survey_interviews",
+      "name_ru": "Опросы и интервью — собственный сбор",
+      "name_en": "Surveys and interviews — original data collection",
+      "name_pt": "Questionários e entrevistas — coleta própria",
+      "status": "planned",
+      "coverage": "Only after institutional ethics review and informed consent",
+      "url": "ETHICS_AND_DIGITAL_DATA.md",
+      "note_ru": "Не административный массив. Планируется для изучения мотивов, сетей поддержки, адаптации, семейных и профессиональных траекторий.",
+      "note_en": "Not an administrative dataset. Planned to study motives, support networks, adaptation, and family and occupational trajectories.",
+      "note_pt": "Não é uma base administrativa. Planejada para estudar motivações, redes de apoio, adaptação e trajetórias familiares e profissionais."
+    }
+  ]
+}
