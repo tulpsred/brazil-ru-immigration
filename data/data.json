@@ -390,22 +390,22 @@
     "updated": "2026-12-28"
   },
   "project_metadata": {
-    "updated_at_utc": "2026-12-28T21:07:49.471768+00:00",
+    "updated_at_utc": "2026-12-28T21:17:26.866821+00:00",
     "pipeline_version": "2.0",
     "note": "A source error never replaces the last successful dataset. Stock and flow measures remain separate."
   },
   "source_status": {
     "pf": {
       "status": "ok",
-      "checked": "2026-12-28T21:07:39.536141+00:00"
+      "checked": "2026-12-28T21:17:17.216931+00:00"
     },
     "unhcr": {
       "status": "ok",
-      "checked": "2026-12-28T21:07:39.923039+00:00"
+      "checked": "2026-12-28T21:17:17.638078+00:00"
     },
     "nat": {
       "status": "ok",
-      "checked": "2026-12-28T21:07:49.471757+00:00"
+      "checked": "2026-12-28T21:17:26.866809+00:00"
     }
   },
   "nat": {
