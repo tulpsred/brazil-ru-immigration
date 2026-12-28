@@ -330,7 +330,7 @@
         8
       ]
     ],
-    "updated": "2026-12-27"
+    "updated": "2026-12-28"
   },
   "unhcr": {
     "yearly": [
@@ -387,25 +387,25 @@
         5
       ]
     ],
-    "updated": "2026-12-27"
+    "updated": "2026-12-28"
   },
   "project_metadata": {
-    "updated_at_utc": "2026-12-27T21:04:10.298386+00:00",
+    "updated_at_utc": "2026-12-28T21:04:27.250798+00:00",
     "pipeline_version": "2.0",
     "note": "A source error never replaces the last successful dataset. Stock and flow measures remain separate."
   },
   "source_status": {
     "pf": {
       "status": "ok",
-      "checked": "2026-12-27T21:04:01.966866+00:00"
+      "checked": "2026-12-28T21:04:14.927952+00:00"
     },
     "unhcr": {
       "status": "ok",
-      "checked": "2026-12-27T21:04:02.320390+00:00"
+      "checked": "2026-12-28T21:04:16.679715+00:00"
     },
     "nat": {
       "status": "ok",
-      "checked": "2026-12-27T21:04:10.298374+00:00"
+      "checked": "2026-12-28T21:04:27.250787+00:00"
     }
   },
   "nat": {
@@ -449,6 +449,6 @@
     "historical_warnings": [],
     "download_warnings": [],
     "methodology_url": "https://www.gov.br/mj/pt-br/assuntos/seus-direitos/migracoes/portal-de-imigracao-laboral/obmigra-1/microdados/naturalizacoes/FichaMetodolgica_Naturalizaes.pdf",
-    "updated": "2026-12-27"
+    "updated": "2026-12-28"
   }
 }
