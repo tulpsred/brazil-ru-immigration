@@ -1,6 +1,7 @@
 name: update-data
 on:
-  schedule: [{cron: '0 6 5,20 * *'}]
+  schedule:
+    - cron: '0 6 5,20 * *'
   workflow_dispatch:
 permissions: {contents: write}
 jobs:
